@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/jarurat-dashboard/static/css/main.b11b17b0.css",
+    "main.js": "/jarurat-dashboard/static/js/main.b668ca98.js",
+    "static/js/453.368bc372.chunk.js": "/jarurat-dashboard/static/js/453.368bc372.chunk.js",
+    "index.html": "/jarurat-dashboard/index.html",
+    "main.b11b17b0.css.map": "/jarurat-dashboard/static/css/main.b11b17b0.css.map",
+    "main.b668ca98.js.map": "/jarurat-dashboard/static/js/main.b668ca98.js.map",
+    "453.368bc372.chunk.js.map": "/jarurat-dashboard/static/js/453.368bc372.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b11b17b0.css",
+    "static/js/main.b668ca98.js"
+  ]
+}
