@@ -4,17 +4,18 @@ import { Download, Search, Users, DollarSign } from 'lucide-react';
 import './index.css'; // <-- important: import the stylesheet
 
 const donationsData = [
-  { donation_id: 'DNT-1001', date: '2025-10-12', donor_name: 'Anjali Sharma', donor_type: 'Individual', amount_inr: 1500, payment_method: 'UPI', campaign: 'Medical Aid', notes: 'One-time gift' },
-  { donation_id: 'DNT-1002', date: '2025-10-15', donor_name: 'Shree Foundation', donor_type: 'Corporate', amount_inr: 50000, payment_method: 'NEFT', campaign: 'Patient Support', notes: 'Monthly pledge' },
-  { donation_id: 'DNT-1003', date: '2025-09-21', donor_name: 'Ramesh Kumar', donor_type: 'Individual', amount_inr: 2000, payment_method: 'Card', campaign: 'Medical Aid', notes: 'In memory of Rekha' },
-  { donation_id: 'DNT-1004', date: '2025-08-05', donor_name: 'Meera Joshi', donor_type: 'Individual', amount_inr: 750, payment_method: 'UPI', campaign: 'Early Detection', notes: 'Recurring (monthly)' },
-  { donation_id: 'DNT-1005', date: '2025-07-19', donor_name: 'Ajay & Co', donor_type: 'Corporate', amount_inr: 25000, payment_method: 'NEFT', campaign: 'Research Fund', notes: 'One-time' },
-  { donation_id: 'DNT-1006', date: '2025-06-30', donor_name: 'Sunita Patel', donor_type: 'Individual', amount_inr: 1200, payment_method: 'Card', campaign: 'Patient Support', notes: 'One-time' },
-  { donation_id: 'DNT-1007', date: '2025-06-12', donor_name: 'Rahul Verma', donor_type: 'Individual', amount_inr: 500, payment_method: 'UPI', campaign: 'General Fund', notes: 'Social campaign' },
-  { donation_id: 'DNT-1008', date: '2025-05-08', donor_name: 'Friends of Jarurat', donor_type: 'Corporate', amount_inr: 100000, payment_method: 'NEFT', campaign: 'Emergency Fund', notes: 'Campaign match' },
-  { donation_id: 'DNT-1009', date: '2025-04-01', donor_name: 'Megha Rao', donor_type: 'Individual', amount_inr: 3000, payment_method: 'Card', campaign: 'Patient Support', notes: 'One-time' },
-  { donation_id: 'DNT-1010', date: '2025-03-22', donor_name: 'Samir Gupta', donor_type: 'Individual', amount_inr: 200, payment_method: 'UPI', campaign: 'Early Detection', notes: 'Small donation' },
+  { donation_id: 'DNT-1011', date: '2025-11-03', donor_name: 'Neha Malhotra', donor_type: 'Individual', amount_inr: 1800, payment_method: 'UPI', campaign: 'Medical Aid', notes: 'One-time gift' },
+  { donation_id: 'DNT-1012', date: '2025-11-10', donor_name: 'CareWell Industries', donor_type: 'Corporate', amount_inr: 75000, payment_method: 'NEFT', campaign: 'Research Fund', notes: 'CSR contribution' },
+  { donation_id: 'DNT-1013', date: '2025-10-28', donor_name: 'Vikram Singh', donor_type: 'Individual', amount_inr: 2500, payment_method: 'Card', campaign: 'Patient Support', notes: 'In honor of family member' },
+  { donation_id: 'DNT-1014', date: '2025-10-02', donor_name: 'Pooja Nair', donor_type: 'Individual', amount_inr: 1000, payment_method: 'UPI', campaign: 'Early Detection', notes: 'Recurring (quarterly)' },
+  { donation_id: 'DNT-1015', date: '2025-09-14', donor_name: 'HealthFirst Trust', donor_type: 'Corporate', amount_inr: 40000, payment_method: 'NEFT', campaign: 'General Fund', notes: 'Annual grant' },
+  { donation_id: 'DNT-1016', date: '2025-08-29', donor_name: 'Amit Kulkarni', donor_type: 'Individual', amount_inr: 600, payment_method: 'UPI', campaign: 'Emergency Fund', notes: 'One-time' },
+  { donation_id: 'DNT-1017', date: '2025-08-11', donor_name: 'Ritu Chawla', donor_type: 'Individual', amount_inr: 2200, payment_method: 'Card', campaign: 'Medical Aid', notes: 'Birthday fundraiser' },
+  { donation_id: 'DNT-1018', date: '2025-07-07', donor_name: 'Unity Corp', donor_type: 'Corporate', amount_inr: 90000, payment_method: 'NEFT', campaign: 'Patient Support', notes: 'Matching donation' },
+  { donation_id: 'DNT-1019', date: '2025-06-18', donor_name: 'Sandeep Iyer', donor_type: 'Individual', amount_inr: 350, payment_method: 'UPI', campaign: 'General Fund', notes: 'Micro-donation' },
+  { donation_id: 'DNT-1020', date: '2025-05-26', donor_name: 'Kavita Deshmukh', donor_type: 'Individual', amount_inr: 5000, payment_method: 'Card', campaign: 'Research Fund', notes: 'One-time' },
 ];
+
 
 export default function DonationDashboard() {
   const [searchTerm, setSearchTerm] = useState('');
